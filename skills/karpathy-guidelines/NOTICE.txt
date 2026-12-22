@@ -1,0 +1,2 @@
+Source: https://github.com/multica-ai/andrej-karpathy-skills
+License: MIT, as stated in the source README (the source repository has no separate LICENSE file).
