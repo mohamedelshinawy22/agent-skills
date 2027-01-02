@@ -1,6 +1,6 @@
 # Agent Skills
 
-80 skill مجانية بتشتغل على Claude وCodex، كل واحدة بملفاتها ورخصتها. الـ skills دي من عمل أصحابها المكتوبين في الجدول، والمستودع ده بيجمّعها ويسهّل تثبيتها.
+82 skill مجانية بتشتغل على Claude وCodex، كل واحدة بملفاتها ورخصتها. الـ skills دي من عمل أصحابها المكتوبين في الجدول، والمستودع ده بيجمّعها ويسهّل تثبيتها.
 
 Free, open-licensed skills for Claude and Codex, collected in one place. Each belongs to the author listed below and keeps its own license.
 
@@ -25,6 +25,7 @@ npx skills add mohamedelshinawy22/agent-skills --skill social -a claude-code -a 
 | [`ai-seo`](skills/ai-seo) | بتخلّي موقعك يتذكر في ردود ChatGPT وPerplexity وAI Overviews. | [zip](https://github.com/mohamedelshinawy22/agent-skills/raw/main/downloads/ai-seo.zip) | MIT | 2025 Corey Haines |
 | [`animated-chart`](skills/animated-chart) | بتحوّل أرقامك لرسم بياني متحرك بيلف loop، من غير ما تغيّر أي قيمة. للـ LinkedIn أو الـ newsletter. | [zip](https://github.com/mohamedelshinawy22/agent-skills/raw/main/downloads/animated-chart.zip) | MIT | 2026 Charlie Hills |
 | [`appllama-app-design-skill`](skills/appllama-app-design-skill) | شاشات موبايل بإحساس native بـ Expo وReact Native، ومبنية على دراسة تطبيقات حقيقية. | [zip](https://github.com/mohamedelshinawy22/agent-skills/raw/main/downloads/appllama-app-design-skill.zip) | MIT | 2026 Antmind Ventures Private Limited (appllama.io) |
+| [`arabic-ui-stress`](skills/arabic-ui-stress) | بتختبر أي صفحة أو داشبورد ببيانات عربي صعبة واتجاه RTL، وبتقولك إيه اللي بيكسر وحلّه. | [zip](https://github.com/mohamedelshinawy22/agent-skills/raw/main/downloads/arabic-ui-stress.zip) | MIT | 2026 mohamedelshinawy22 |
 | [`brand-intake`](skills/brand-intake) | خطوة الإعداد لباقي skills الموشن: بتسألك وتاخد صور مرجعية وتطلع brand.md وMOTION.md يمشي عليهم أي فيديو بعد كده. | [zip](https://github.com/mohamedelshinawy22/agent-skills/raw/main/downloads/brand-intake.zip) | MIT | 2026 Charlie Hills |
 | [`competitors`](skills/competitors) | بتعمل صفحات مقارنة وبدائل ("X vs Y") بكلام عادل عن المنافس. | [zip](https://github.com/mohamedelshinawy22/agent-skills/raw/main/downloads/competitors.zip) | MIT | 2025 Corey Haines |
 | [`content-strategy`](skills/content-strategy) | بتخطط المحتوى: مواضيع وأولويات وروزنامة مربوطة بالعملاء والبحث. | [zip](https://github.com/mohamedelshinawy22/agent-skills/raw/main/downloads/content-strategy.zip) | MIT | 2025 Corey Haines |
@@ -54,6 +55,7 @@ npx skills add mohamedelshinawy22/agent-skills --skill social -a claude-code -a 
 | [`launch`](skills/launch) | بتخطط إطلاق منتج أو feature: الجاهزية والتوقيت وwaitlist وProduct Hunt. | [zip](https://github.com/mohamedelshinawy22/agent-skills/raw/main/downloads/launch.zip) | MIT | 2025 Corey Haines |
 | [`launch-video`](skills/launch-video) | فيديو إطلاق منتج 30 لـ 45 ثانية بشاشات المنتج الحقيقية وحركة كاميرا هادية وCTA واضح. | [zip](https://github.com/mohamedelshinawy22/agent-skills/raw/main/downloads/launch-video.zip) | MIT | 2026 Charlie Hills |
 | [`lead-magnets`](skills/lead-magnets) | بتخطط هدية مجانية مقابل الإيميل: تدّي إيه وتطلب قد إيه. | [zip](https://github.com/mohamedelshinawy22/agent-skills/raw/main/downloads/lead-magnets.zip) | MIT | 2025 Corey Haines |
+| [`learn-my-taste`](skills/learn-my-taste) | بتحوّل ملاحظاتك على الفيديوهات والبوستات والتصميمات لقواعد محفوظة بعد موافقتك، عشان الغلطة ما تتكررش. | [zip](https://github.com/mohamedelshinawy22/agent-skills/raw/main/downloads/learn-my-taste.zip) | MIT | 2026 mohamedelshinawy22 |
 | [`loop-cover`](skills/loop-cover) | بتحوّل غلاف newsletter أو مقال لـ GIF بيلف من غير ما القطع يبان، وعنصر واحد بس هو اللي بيتحرك. | [zip](https://github.com/mohamedelshinawy22/agent-skills/raw/main/downloads/loop-cover.zip) | MIT | 2026 Charlie Hills |
 | [`marketing-ideas`](skills/marketing-ideas) | 139 فكرة تسويق لمنتجات software، للي وقته وميزانيته قليلين. | [zip](https://github.com/mohamedelshinawy22/agent-skills/raw/main/downloads/marketing-ideas.zip) | MIT | 2025 Corey Haines |
 | [`marketing-psychology`](skills/marketing-psychology) | بتطبّق علم النفس في التسويق وتقول لك الأسلوب ده أمين ولا لأ. | [zip](https://github.com/mohamedelshinawy22/agent-skills/raw/main/downloads/marketing-psychology.zip) | MIT | 2025 Corey Haines |

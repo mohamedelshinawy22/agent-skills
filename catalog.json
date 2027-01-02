@@ -1,7 +1,7 @@
 {
  "version": 1,
  "repository": "mohamedelshinawy22/agent-skills",
- "count": 80,
+ "count": 82,
  "skills": [
   {
    "name": "ai-seo",
@@ -79,6 +79,24 @@
     "references/native-controls.md",
     "references/performance.md",
     "references/simulator-loop.md"
+   ]
+  },
+  {
+   "name": "arabic-ui-stress",
+   "brief_ar": "بتختبر أي صفحة أو داشبورد ببيانات عربي صعبة واتجاه RTL، وبتقولك إيه اللي بيكسر وحلّه.",
+   "category": "design",
+   "description_en": "Tests a page, dashboard or app screen with realistic hard Arabic data and RTL, then lists what breaks and the fix. Use on 'اختبر الواجهة', 'جرّب أسوأ بيانات', 'الموقع بيكسر مع العربي', 'RTL test', or before delivery.",
+   "license": "MIT",
+   "credit": "2026 mohamedelshinawy22",
+   "source": "claude",
+   "added": "2027-01-02",
+   "updated": "2027-01-02",
+   "path": "skills/arabic-ui-stress",
+   "zip": "downloads/arabic-ui-stress.zip",
+   "zip_sha256": "8791024e0aba053f05a9434bf6a8195fa7906437ff66c9c1997ed0336e7d8e62",
+   "files": [
+    "LICENSE",
+    "SKILL.md"
    ]
   },
   {
@@ -1166,6 +1184,24 @@
     "references/content-to-skill-release.md",
     "references/content-to-skill.md",
     "references/format-guide.md"
+   ]
+  },
+  {
+   "name": "learn-my-taste",
+   "brief_ar": "بتحوّل ملاحظاتك على الفيديوهات والبوستات والتصميمات لقواعد محفوظة بعد موافقتك، عشان الغلطة ما تتكررش.",
+   "category": "design",
+   "description_en": "Turns the user's corrections on videos, posts and designs into saved rules so they are not repeated. Use on 'اتعلم من ملاحظاتي', 'سجل ذوقي', 'ماتكررش الغلطة دي', 'learn my taste', or after several rounds of edits.",
+   "license": "MIT",
+   "credit": "2026 mohamedelshinawy22",
+   "source": "claude",
+   "added": "2027-01-02",
+   "updated": "2027-01-02",
+   "path": "skills/learn-my-taste",
+   "zip": "downloads/learn-my-taste.zip",
+   "zip_sha256": "fc908247b1c4b61e9d9979321d6551592e1ecdbe6d4c6a1a76adf28a0bfb623a",
+   "files": [
+    "LICENSE",
+    "SKILL.md"
    ]
   },
   {

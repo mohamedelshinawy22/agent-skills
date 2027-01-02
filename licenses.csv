@@ -2,6 +2,7 @@ skill,license,copyright
 ai-seo,MIT,2025 Corey Haines
 animated-chart,MIT,2026 Charlie Hills
 appllama-app-design-skill,MIT,2026 Antmind Ventures Private Limited (appllama.io)
+arabic-ui-stress,MIT,2026 mohamedelshinawy22
 brand-intake,MIT,2026 Charlie Hills
 competitors,MIT,2025 Corey Haines
 content-strategy,MIT,2025 Corey Haines
@@ -9,6 +10,7 @@ copy-editing,MIT,2025 Corey Haines
 copywriting,MIT,2025 Corey Haines
 diagram-design,MIT,2025 Cathryn Lavery
 explainer-video,MIT,2026 Crazy Mei (@CrazyKaomei / github.com/kaomei)
+grill-me,MIT,2026 Matt Pocock (adapted)
 hallmark,MIT,2026 Hallmark contributors
 humanizer,MIT,2025 Siqi Chen
 hyperframes,Apache-2.0,
@@ -26,9 +28,11 @@ ig-repurpose,MIT,2026 Jake Schincariol
 ig-story,MIT,2026 Jake Schincariol
 ig-viral,MIT,2026 Jake Schincariol
 impeccable,Apache-2.0,
-launch-video,MIT,2026 Charlie Hills
+karpathy-guidelines,MIT (README only),multica-ai/andrej-karpathy-skills
 launch,MIT,2025 Corey Haines
+launch-video,MIT,2026 Charlie Hills
 lead-magnets,MIT,2025 Corey Haines
+learn-my-taste,MIT,2026 mohamedelshinawy22
 loop-cover,MIT,2026 Charlie Hills
 marketing-ideas,MIT,2025 Corey Haines
 marketing-psychology,MIT,2025 Corey Haines
@@ -77,5 +81,3 @@ yt-script,MIT,2026 Jake Schincariol
 yt-seo,MIT,2026 Jake Schincariol
 yt-shorts,MIT,2026 Jake Schincariol
 yt-viral,MIT,2026 Jake Schincariol
-grill-me,MIT,2026 Matt Pocock (adapted)
-karpathy-guidelines,MIT (README only),multica-ai/andrej-karpathy-skills
